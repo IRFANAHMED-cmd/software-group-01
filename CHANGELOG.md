@@ -12,6 +12,10 @@
 - Added simulated customer deposit money feature.
 - Documented the task and acceptance criteria.
 
-## C-03: Customer Withdraw Money
+## C-04: Customer Withdraw Money
 - Added simulated customer withdraw money feature.
+- Documented the task and acceptance criteria.
+
+## C-05: Customer Transfer Money
+- Added simulated customer transfer money feature.
 - Documented the task and acceptance criteria.
