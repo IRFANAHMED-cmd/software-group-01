@@ -7,3 +7,11 @@
 ## C-02: Customer View Balance
 - Added simulated customer view balance feature.
 - Documented the task and acceptance criteria.
+
+## C-03: Customer Deposit Money
+- Added simulated customer deposit money feature.
+- Documented the task and acceptance criteria.
+
+## C-03: Customer Withdraw Money
+- Added simulated customer withdraw money feature.
+- Documented the task and acceptance criteria.
