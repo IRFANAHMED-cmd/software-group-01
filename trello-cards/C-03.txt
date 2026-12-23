@@ -1,0 +1,11 @@
+Task ID: C-03
+
+Task Title: Customer Deposit Money
+
+User Story:
+As a customer,
+I want to deposit money into my account,
+So that I can add money to my bank account.
+
+Acceptance Criteria:
+Account balance increases after successful deposit
