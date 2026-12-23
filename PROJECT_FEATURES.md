@@ -14,3 +14,8 @@ Status: Implemented
 Description: Customer can deposit money into their account.
 Assigned to: IRFAN AHMED
 Status: Implemented
+
+#C-03: Withdraw Money
+Description: Customer can withdraw money from their account.
+Assigned to: IRFAN AHMED
+Status: Implemented
