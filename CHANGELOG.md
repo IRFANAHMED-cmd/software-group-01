@@ -49,3 +49,9 @@
 
 * Added simulated generate customer account statement feature.
 * Documented the task and acceptance criteria.
+
+## M-03: Monitor Transactions
+
+* Added simulated manager transaction monitoring feature.
+* Documented the task and acceptance criteria.
+
