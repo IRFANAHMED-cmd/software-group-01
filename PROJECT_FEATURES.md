@@ -65,3 +65,12 @@ Assigned to: SHADMAN MUHAMMAD SINAN
 
 Status: Implemented
 
+
+\#M-03: Monitor Transactions
+
+Description: Manager can monitor branch transactions, customer account balances and high-value transactions.
+
+Assigned to: ARNOB DAS
+
+Status: Implemented (Documentation Simulation)
+
