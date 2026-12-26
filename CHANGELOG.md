@@ -70,3 +70,9 @@
 * Added simulated manager loan approval and rejection feature.
 * Documented the task and acceptance criteria.
 
+
+## M-07: Monitor Employees
+
+* Added simulated manager employee monitoring feature.
+* Documented the task and acceptance criteria.
+
