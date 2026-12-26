@@ -1,0 +1,16 @@
+Task ID: M-03
+
+Feature: Monitor Transactions
+
+User Story:
+As a Manager,
+I want to monitor customer account balances and high-value transactions,
+So that I can oversee branch financial activities and identify unusual transactions.
+
+Acceptance Criteria:
+- Manager can view branch transaction records.
+- Transaction ID, date, type, amount and status are displayed.
+- Manager can view customer account balances.
+- High-value transactions can be filtered and reviewed.
+- Transaction audit details are available.
+- Unauthorized users cannot access the monitoring module.
