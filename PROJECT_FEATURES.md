@@ -65,6 +65,29 @@ Assigned to: SHADMAN MUHAMMAD SINAN
 
 Status: Implemented
 
+\#A-01: Admin Login
+
+Description: Admin can log in with valid username and password to access the admin panel of the bank management system.
+
+Assigned to: RAFSAN JAHIN RAD
+
+Status: Implemented
+
+\#A-02: Add Employee
+
+Description: Admin can add a new employee with their details to register them in the bank management system.
+
+Assigned to: RAFSAN JAHIN RAD
+
+Status: Implemented
+
+\#A-03: Manage Employees
+
+Description: Admin can view, update, or delete employee records to keep employee information accurate and up to date.
+
+Assigned to: RAFSAN JAHIN RAD
+
+Status: Implemented
 
 \#M-03: Monitor Transactions
 
@@ -73,4 +96,3 @@ Description: Manager can monitor branch transactions, customer account balances 
 Assigned to: ARNOB DAS
 
 Status: Implemented (Documentation Simulation)
-

@@ -50,8 +50,22 @@
 * Added simulated generate customer account statement feature.
 * Documented the task and acceptance criteria.
 
+## A-01: Admin Login
+
+- Added simulated admin login feature.
+- Documented the task and acceptance criteria.
+
+## A-02: Add Employee
+
+- Added simulated add employee feature.
+- Documented the task and acceptance criteria.
+
+## A-03: Manage Employees
+
+- Added simulated manage employees feature.
+- Documented the task and acceptance criteria.
+
 ## M-03: Monitor Transactions
 
 * Added simulated manager transaction monitoring feature.
 * Documented the task and acceptance criteria.
-
