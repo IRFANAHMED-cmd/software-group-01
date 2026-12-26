@@ -1,21 +1,32 @@
 # Changelog
 
 ## C-01: Customer Login
-- Added simulated customer login feature.
-- Documented the task and acceptance criteria.
+
+* Added simulated customer login feature.
+* Documented the task and acceptance criteria.
 
 ## C-02: Customer View Balance
-- Added simulated customer view balance feature.
-- Documented the task and acceptance criteria.
+
+* Added simulated customer view balance feature.
+* Documented the task and acceptance criteria.
 
 ## C-03: Customer Deposit Money
-- Added simulated customer deposit money feature.
-- Documented the task and acceptance criteria.
+
+* Added simulated customer deposit money feature.
+* Documented the task and acceptance criteria.
 
 ## C-04: Customer Withdraw Money
-- Added simulated customer withdraw money feature.
-- Documented the task and acceptance criteria.
+
+* Added simulated customer withdraw money feature.
+* Documented the task and acceptance criteria.
 
 ## C-05: Customer Transfer Money
-- Added simulated customer transfer money feature.
-- Documented the task and acceptance criteria.
+
+* Added simulated customer transfer money feature.
+* Documented the task and acceptance criteria.
+
+## E-01: Employee Login
+
+* Added simulated employee login feature.
+* Documented the task and acceptance criteria.
+
