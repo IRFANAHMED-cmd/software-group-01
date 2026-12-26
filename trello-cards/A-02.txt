@@ -1,0 +1,14 @@
+Task ID: A-02
+
+Task Title: Add Employee
+
+User Story:
+As an admin,
+I want to add a new employee with their details,
+So that the employee can be registered in the bank management system.
+
+Acceptance Criteria:
+1. The admin can enter the employee's name, email, role, and contact details.
+2. The system validates all required fields before saving.
+3. The system saves the new employee record to the database.
+4. The system displays a confirmation message after successfully adding the employee.
