@@ -41,3 +41,11 @@ Assigned to: SHADMAN MUHAMMAD SINAN
 
 Status: Implemented
 
+\#E-03: Search and Update Customer Records
+
+Description: Employee can search and update customer records by ID or name to keep client information accurate and up to date.
+
+Assigned to: SHADMAN MUHAMMAD SINAN
+
+Status: Implemented
+
