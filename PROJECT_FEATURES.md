@@ -57,3 +57,11 @@ Assigned to: SHADMAN MUHAMMAD SINAN
 
 Status: Implemented
 
+\#E-05: Generate Customer Account Statement
+
+Description: Employee can generate a customer's account statement for a selected date range showing transactions and balances.
+
+Assigned to: SHADMAN MUHAMMAD SINAN
+
+Status: Implemented
+
