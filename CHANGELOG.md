@@ -44,3 +44,8 @@
 
 * Added simulated process customer deposit and withdrawal feature.
 * Documented the task and acceptance criteria.
+
+## E-05: Generate Customer Account Statement
+
+* Added simulated generate customer account statement feature.
+* Documented the task and acceptance criteria.
