@@ -1,0 +1,11 @@
+Task ID: E-01
+
+Feature: Employee Login
+
+User Story:
+As an Employee,
+I want to log in with my valid staff credentials,
+So that I can securely access the internal banking operations portal.
+
+Acceptance Criteria:
+Employee dashboard and authorized operational modules are displayed after login.
