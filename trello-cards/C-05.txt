@@ -1,0 +1,11 @@
+Task ID: C-04
+
+Task Title: Customer Transfer Money
+
+User Story:
+As a customer,
+I want to transfer money into another account,
+So that I can send money to other account holders.
+
+Acceptance Criteria:
+Sender's and receiver's balance are updated correctly.

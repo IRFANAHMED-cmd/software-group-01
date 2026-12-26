@@ -1,0 +1,11 @@
+Task ID: C-02
+
+Task Title: Customer View Balance
+
+User Story:
+As a customer,
+I want to view my account balance,
+So that I can monitor my available funds.
+
+Acceptance Criteria:
+Current balance is displayed correctly.
