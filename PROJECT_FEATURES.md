@@ -49,3 +49,11 @@ Assigned to: SHADMAN MUHAMMAD SINAN
 
 Status: Implemented
 
+\#E-04: Process Customer Deposit and Withdrawal
+
+Description: Employee can process over-the-counter cash deposits and withdrawals for customers and update their account balance.
+
+Assigned to: SHADMAN MUHAMMAD SINAN
+
+Status: Implemented
+

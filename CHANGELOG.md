@@ -39,3 +39,8 @@
 
 * Added simulated search and update customer records feature.
 * Documented the task and acceptance criteria.
+
+## E-04: Process Customer Deposit and Withdrawal
+
+* Added simulated process customer deposit and withdrawal feature.
+* Documented the task and acceptance criteria.
