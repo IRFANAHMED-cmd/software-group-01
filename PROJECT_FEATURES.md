@@ -41,3 +41,27 @@ Assigned to: SHADMAN MUHAMMAD SINAN
 
 Status: Implemented
 
+\#E-03: Search and Update Customer Records
+
+Description: Employee can search and update customer records by ID or name to keep client information accurate and up to date.
+
+Assigned to: SHADMAN MUHAMMAD SINAN
+
+Status: Implemented
+
+\#E-04: Process Customer Deposit and Withdrawal
+
+Description: Employee can process over-the-counter cash deposits and withdrawals for customers and update their account balance.
+
+Assigned to: SHADMAN MUHAMMAD SINAN
+
+Status: Implemented
+
+\#E-05: Generate Customer Account Statement
+
+Description: Employee can generate a customer's account statement for a selected date range showing transactions and balances.
+
+Assigned to: SHADMAN MUHAMMAD SINAN
+
+Status: Implemented
+
