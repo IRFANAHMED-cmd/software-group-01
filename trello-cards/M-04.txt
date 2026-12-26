@@ -1,0 +1,19 @@
+Task ID: M-04
+
+Feature: Approve/Reject Loans
+
+User Story:
+As a Manager,
+I want to approve or reject escalated customer loan applications,
+So that I can make final credit decisions on high-value or escalated loan requests.
+
+Acceptance Criteria:
+- Manager can view pending escalated loan applications.
+- Manager can review applicant and loan information.
+- Manager can review recommendations forwarded by the Loan Officer.
+- Manager can approve or reject loan applications.
+- Rejection reasons are recorded when applicable.
+- Loan status updates to Approved or Rejected.
+- Customer and Loan Officer are notified of the decision.
+- Duplicate final decisions are prevented.
+- Only authorized managers can approve or reject escalated loans.

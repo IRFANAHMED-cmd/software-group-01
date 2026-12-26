@@ -64,3 +64,9 @@
 
 - Added simulated manage employees feature.
 - Documented the task and acceptance criteria.
+
+## M-04: Approve/Reject Loans
+
+* Added simulated manager loan approval and rejection feature.
+* Documented the task and acceptance criteria.
+

@@ -89,3 +89,12 @@ Description: Admin can view, update, or delete employee records to keep employee
 Assigned to: RAFSAN JAHIN RAD
 
 Status: Implemented
+
+\#M-04: Approve/Reject Loans
+
+Description: Manager can review escalated loan applications, approve or reject requests, record decisions and notify the customer and Loan Officer.
+
+Assigned to: ARNOB DAS
+
+Status: Implemented (Documentation Simulation)
+
