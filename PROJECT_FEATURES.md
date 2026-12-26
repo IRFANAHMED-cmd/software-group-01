@@ -33,3 +33,11 @@ Assigned to: SHADMAN MUHAMMAD SINAN
 
 Status: Implemented
 
+\#E-02: Register New Customer Profile
+
+Description: Employee can register a new customer profile to onboard new clients into the banking system.
+
+Assigned to: SHADMAN MUHAMMAD SINAN
+
+Status: Implemented
+
