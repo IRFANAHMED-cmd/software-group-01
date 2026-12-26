@@ -1,0 +1,15 @@
+Task ID: A-03
+
+Task Title: Manage Employees
+
+User Story:
+As an admin,
+I want to view, update, or delete employee records,
+So that I can keep the employee information accurate and up to date in the bank management system.
+
+Acceptance Criteria:
+1. The admin can view the list of all registered employees.
+2. The admin can edit and update an existing employee's details.
+3. The admin can delete an employee record from the system.
+4. The system validates updated fields and confirms before deleting a record.
+5. The system displays a confirmation message after successfully updating or deleting an employee.
