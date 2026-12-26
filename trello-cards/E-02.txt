@@ -1,0 +1,11 @@
+Task ID: E-02
+
+Feature: Register New Customer Profile
+
+User Story:
+As an Employee,
+I want to register a new customer profile,
+So that I can onboard new clients into the banking system.
+
+Acceptance Criteria:
+Customer personal details are verified, saved, and assigned a unique Customer ID.

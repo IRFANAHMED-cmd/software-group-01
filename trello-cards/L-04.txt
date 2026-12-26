@@ -1,0 +1,11 @@
+Task ID: L-04
+
+Task Title: Calculate eligible loan amount
+
+User Story:
+As a loan officer,
+I want to calculate the eligible loan amount based on an applicant's financial information,
+So that I can recommend an appropriate loan amount.
+
+Acceptance Criteria:
+The system does initial checks on applicant financial state and credit score to ensure the loan request is under bank loan criteria.

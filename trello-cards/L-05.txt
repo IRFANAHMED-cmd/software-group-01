@@ -1,0 +1,11 @@
+Task ID: L-05
+
+Task Title: Document Verification System.
+
+User Story:
+As a Loan Officer,
+I want to verify documents submitted by loan applicants,
+So that I can ensure the authenticity and completeness of their applications.
+
+Acceptance Criteria:
+The system allows me to clearly view provided/submitted documents and mark them as verified or unverified or fabrications.

@@ -1,0 +1,11 @@
+Task ID: L-01
+
+Task Title: Loan Officer Login
+
+User Story:
+As a Loan Officer,
+I want to log in using my authorized credentials,
+So that I can securely access loan management dashboard.
+
+Acceptance Criteria:
+Valid credentials are accepted and authorized get entry.
