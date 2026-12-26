@@ -1,0 +1,11 @@
+Task ID: E-04
+
+Feature: Process Customer Deposit and Withdrawal
+
+User Story:
+As an Employee,
+I want to process over-the-counter cash deposits and withdrawals for customers,
+So that I can assist clients with in-branch transactions accurately and securely.
+
+Acceptance Criteria:
+Customer account balance is updated immediately after verifying account details and transaction amount, and a transaction confirmation is recorded.

@@ -1,0 +1,11 @@
+Task ID: L-02
+
+Task Title: View submitted documents.
+
+User Story:
+As a Loan Officer,
+I want to view all submitted loan applications,
+So that I can monitor and manage customer loan requests.
+
+Acceptance Criteria:
+Proper applicant information and status is displayed.
