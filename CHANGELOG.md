@@ -30,3 +30,8 @@
 * Added simulated employee login feature.
 * Documented the task and acceptance criteria.
 
+## E-02: Register New Customer Profile
+
+* Added simulated register new customer profile feature.
+* Documented the task and acceptance criteria.
+
