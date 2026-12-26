@@ -98,3 +98,12 @@ Assigned to: ARNOB DAS
 
 Status: Implemented (Documentation Simulation)
 
+
+\#M-07: Monitor Employees
+
+Description: Manager can monitor employee activities, transaction summaries, employee status, activity logs and flagged activities.
+
+Assigned to: ARNOB DAS
+
+Status: Implemented (Documentation Simulation)
+
