@@ -35,3 +35,7 @@
 * Added simulated register new customer profile feature.
 * Documented the task and acceptance criteria.
 
+## E-03: Search and Update Customer Records
+
+* Added simulated search and update customer records feature.
+* Documented the task and acceptance criteria.
