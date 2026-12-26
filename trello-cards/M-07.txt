@@ -1,0 +1,18 @@
+Task ID: M-07
+
+Feature: Monitor Employees
+
+User Story:
+As a Manager,
+I want to monitor employee activities and operational performance,
+So that I can ensure staff productivity, accountability and adherence to banking procedures.
+
+Acceptance Criteria:
+- Manager can view total and active employees.
+- Employee name, ID, role and activity status are displayed.
+- Employee transaction handling summaries are displayed.
+- Employee last active time is displayed.
+- Manager can review employee activity logs.
+- Flagged activities are displayed for authorized review.
+- Monitoring does not modify employee or transaction records.
+- Unauthorized users cannot access employee monitoring information.

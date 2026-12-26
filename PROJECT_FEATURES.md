@@ -65,6 +65,7 @@ Assigned to: SHADMAN MUHAMMAD SINAN
 
 Status: Implemented
 
+
 \#A-01: Admin Login
 
 Description: Admin can log in with valid username and password to access the admin panel of the bank management system.
@@ -89,6 +90,24 @@ Assigned to: RAFSAN JAHIN RAD
 
 Status: Implemented
 
+\#M-04: Approve/Reject Loans
+
+Description: Manager can review escalated loan applications, approve or reject requests, record decisions and notify the customer and Loan Officer.
+
+Assigned to: ARNOB DAS
+
+Status: Implemented (Documentation Simulation)
+
+
+\#M-07: Monitor Employees
+
+Description: Manager can monitor employee activities, transaction summaries, employee status, activity logs and flagged activities.
+
+Assigned to: ARNOB DAS
+
+Status: Implemented (Documentation Simulation)
+
+
 \#M-03: Monitor Transactions
 
 Description: Manager can monitor branch transactions, customer account balances and high-value transactions.
@@ -96,3 +115,4 @@ Description: Manager can monitor branch transactions, customer account balances 
 Assigned to: ARNOB DAS
 
 Status: Implemented (Documentation Simulation)
+
